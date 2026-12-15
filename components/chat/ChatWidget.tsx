@@ -301,6 +301,36 @@ const MessageBubble = memo(function MessageBubble({
 
 export function ChatWidget() {
   const [isOpen, setIsOpen] = useState(false);
+  const playToggleTone = useCallback(() => {
+    try {
+      const AudioContextClass = window.AudioContext ?? (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      if (!AudioContextClass) return;
+      const context = new AudioContextClass();
+      const oscillator = context.createOscillator();
+      const gain = context.createGain();
+      oscillator.type = "sine";
+      oscillator.frequency.setValueAtTime(660, context.currentTime);
+      oscillator.frequency.exponentialRampToValueAtTime(880, context.currentTime + 0.045);
+      gain.gain.setValueAtTime(0.0001, context.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.025, context.currentTime + 0.008);
+      gain.gain.exponentialRampToValueAtTime(0.0001, context.currentTime + 0.07);
+      oscillator.connect(gain);
+      gain.connect(context.destination);
+      oscillator.start();
+      oscillator.stop(context.currentTime + 0.075);
+      oscillator.onended = () => void context.close();
+    } catch {
+      // Keep the chat usable if audio is unavailable.
+    }
+  }, []);
+  const toggleChat = useCallback(() => {
+    playToggleTone();
+    setIsOpen((open) => !open);
+  }, [playToggleTone]);
+  const closeChat = useCallback(() => {
+    playToggleTone();
+    setIsOpen(false);
+  }, [playToggleTone]);
   const [messages, setMessages] = useState<Message[]>([WELCOME_MESSAGE]);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
@@ -878,7 +908,7 @@ export function ChatWidget() {
       <motion.button
         ref={fabRef}
         type="button"
-        onClick={() => setIsOpen((open) => !open)}
+        onClick={toggleChat}
         aria-label={isOpen ? "Close chat assistant" : "Open chat assistant"}
         aria-expanded={isOpen}
         aria-haspopup="dialog"
@@ -1025,7 +1055,7 @@ export function ChatWidget() {
                 {/* Direct Close in Header */}
                 <button
                   type="button"
-                  onClick={() => setIsOpen(false)}
+                  onClick={closeChat}
                   aria-label="Close chat"
                   title="Close chat"
                   className="grid h-8 w-8 shrink-0 cursor-pointer place-items-center rounded-xl text-white/40 transition-colors hover:bg-white/[0.06] hover:text-white/80 focus-visible:ring-2 focus-visible:ring-[#61DAFB]/60 focus-visible:outline-none"

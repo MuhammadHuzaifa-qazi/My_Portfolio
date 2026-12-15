@@ -17,7 +17,7 @@ export const SITE_CONFIG = {
   description:
     "Portfolio of Mohammad Huzaifa — Agentic AI Developer, Full-Stack Engineer, and LLM Systems specialist.",
   email: "huzaifaqazi63@gmail.com",
-  github: "https://github.com/MohammadHuzaifa-qazi",
+  github: "https://github.com/MuhammadHuzaifa-qazi",
   linkedin: "https://www.linkedin.com/in/muhammad-huzaifa-5b79502ba/",
 };
 
@@ -85,7 +85,7 @@ export const PROJECTS = [
       "Built a multi-user task management app with secure JWT authentication, enabling full CRUD operations and per-user data isolation.",
     tech: ["Python", "FastAPI", "Next.js 16", "PostgreSQL", "Docker", "JWT"],
     liveUrl: "https://hackathon-todo-app-five.vercel.app/",
-    githubUrl: "https://github.com/MohammadHuzaifa-qazi/Hackathon-Todo_App",
+    githubUrl: "https://github.com/MuhammadHuzaifa-qazi/Hackathon-Todo_App",
     tag: "Hackathon II",
   },
   {
@@ -94,7 +94,7 @@ export const PROJECTS = [
       "Generated a complete textbook on Physical AI & Humanoid Robotics using spec-driven development and AI-assisted content generation.",
     tech: ["Python", "FastAPI", "RAG", "Docusaurus"],
     liveUrl: "https://huzaifaqazi.github.io/Hackathon_Book_Generated",
-    githubUrl: "https://github.com/MohammadHuzaifa-qazi/Hackathon_Book_Generated",
+    githubUrl: "https://github.com/MuhammadHuzaifa-qazi/Hackathon_Book_Generated",
     tag: "Hackathon I",
   },
   {
@@ -103,7 +103,7 @@ export const PROJECTS = [
       "Designed and developed a premium brand showcase for a real client featuring parallax scroll, glass-morphism UI, and animated product pages.",
     tech: ["Next.js 16", "Tailwind CSS v4", "Framer Motion", "Web3Forms"],
     liveUrl: "https://central-scents-perfume-store.vercel.app",
-    githubUrl: "https://github.com/MohammadHuzaifa-qazi/Central_Scents_Perfume_website",
+    githubUrl: "https://github.com/MuhammadHuzaifa-qazi/Central_Scents_Perfume_website",
     tag: "Freelance Client",
   },
   {
@@ -112,7 +112,7 @@ export const PROJECTS = [
       "Collaborated in a team to build ThermalOS within a competitive hackathon format, contributing to both backend and frontend development.",
     tech: ["Python", "FastAPI", "Next.js", "Docker"],
     liveUrl: "#",
-    githubUrl: "https://github.com/MohammadHuzaifa-qazi/ThermalOS",
+    githubUrl: "https://github.com/MuhammadHuzaifa-qazi/ThermalOS",
     tag: "Team Project",
   },
   {
@@ -121,7 +121,7 @@ export const PROJECTS = [
       "Built a retrieval-augmented chatbot that answers questions about my resume — embeds resume data, retrieves relevant context, and generates accurate responses.",
     tech: ["Python", "Streamlit", "RAG", "LangChain", "GroqLLM"],
     liveUrl: "https://huzaifa-resume-chatbot.streamlit.app/",
-    githubUrl: "https://github.com/MohammadHuzaifa-qazi/AgenticAI-Using-LangGraph/tree/main/projects/chatbot",
+    githubUrl: "https://github.com/MuhammadHuzaifa-qazi/AgenticAI-Using-LangGraph/tree/main/projects/chatbot",
     tag: "AI Rag Project",
   },
   {
@@ -130,7 +130,7 @@ export const PROJECTS = [
       "Developed a complex agentic pipeline using LangGraph state machines for multi-step AI workflows.",
     tech: ["Python", "LangGraph", "LangChain"],
     liveUrl: "#",
-    githubUrl: "https://github.com/MohammadHuzaifa-qazi/AgenticAI-Using-LangGraph",
+    githubUrl: "https://github.com/MuhammadHuzaifa-qazi/AgenticAI-Using-LangGraph",
     tag: "AI Project",
   },
 ];

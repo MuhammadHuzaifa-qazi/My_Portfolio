@@ -57,11 +57,11 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.9 }}
-            className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[0.03] px-5 py-3 mb-8"
+            className="inline-flex items-center gap-3 rounded-full border border-[#61DAFB]/20 bg-[#61DAFB]/[0.07] px-4 py-2.5 mb-8 shadow-[0_8px_30px_rgba(97,218,251,0.08)]"
           >
-            <div className="h-2 w-2 rounded-full bg-[#61DAFB] shadow-[0_0_15px_rgba(97,218,251,0.8)] animate-pulse-react" />
-            <span className="font-sans text-[11px] uppercase tracking-[0.25em] text-white/50">
-              Available for opportunities
+            <div className="h-2 w-2 rounded-full bg-[#61DAFB] shadow-[0_0_12px_rgba(97,218,251,0.75)] animate-pulse-react" />
+            <span className="font-sans text-xs font-medium tracking-wide text-[#b8efff]">
+              Open to work <span className="mx-1.5 text-[#61DAFB]/50">·</span> Available for hire
             </span>
           </motion.div>
 

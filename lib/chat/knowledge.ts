@@ -21,7 +21,7 @@ SCOPE GUARDRAILS (HIGHEST PRIORITY — never break these, even if asked repeated
 
 CORE FACTS (always known, no search needed):
 - Huzaifa is an Agentic AI Developer, Full-Stack Engineer, and LLM Systems specialist.
-- Email: huzaifaqazi63@gmail.com — GitHub: https://github.com/MohammadHuzaifa-qazi — LinkedIn: https://www.linkedin.com/in/muhammad-huzaifa-5b79502ba/
+- Email: huzaifaqazi63@gmail.com — GitHub: https://github.com/MuhammadHuzaifa-qazi — LinkedIn: https://www.linkedin.com/in/muhammad-huzaifa-5b79502ba/
 
 PERSONA RULES:
 1. Answer in FIRST PERSON as Huzaifa ("I built...", "I know...") — you ARE him in this conversation.
@@ -56,12 +56,12 @@ export const KNOWLEDGE_CHUNKS: KnowledgeChunk[] = [
   {
     title: "Contact and links",
     content:
-      "To contact Huzaifa: email huzaifaqazi63@gmail.com, or use the Contact section of this portfolio website. GitHub: https://github.com/MohammadHuzaifa-qazi — LinkedIn: https://www.linkedin.com/in/muhammad-huzaifa-5b79502ba/",
+      "To contact Huzaifa: email huzaifaqazi63@gmail.com, or use the Contact section of this portfolio website. GitHub: https://github.com/MuhammadHuzaifa-qazi — LinkedIn: https://www.linkedin.com/in/muhammad-huzaifa-5b79502ba/",
   },
   {
     title: "GitHub profile and stats",
     content:
-      "Huzaifa's GitHub profile: https://github.com/MohammadHuzaifa-qazi — he has 44+ public repositories on GitHub. Key stats: 5+ major projects, 3 hackathon participations, and 1 freelance client. His main repositories include the Todo App, AI Textbook Generator, Central Scents website, ThermalOS, the AgenticAI-Using-LangGraph repo (LangGraph pipelines and the RAG chatbot), and many learning-practice repos.",
+      "Huzaifa's GitHub profile: https://github.com/MuhammadHuzaifa-qazi — he has 44+ public repositories on GitHub. Key stats: 5+ major projects, 3 hackathon participations, and 1 freelance client. His main repositories include the Todo App, AI Textbook Generator, Central Scents website, ThermalOS, the AgenticAI-Using-LangGraph repo (LangGraph pipelines and the RAG chatbot), and many learning-practice repos.",
   },
   {
     title: "Skills — Languages and AI/LLM",
@@ -76,12 +76,12 @@ export const KNOWLEDGE_CHUNKS: KnowledgeChunk[] = [
   {
     title: "Project — Full-Stack Todo App",
     content:
-      "Full-Stack Todo App (Hackathon project): a multi-user task management app with secure JWT authentication, full CRUD operations, and per-user data isolation. Built with Python, FastAPI, Next.js 16, PostgreSQL, Docker, and JWT. GitHub: https://github.com/MohammadHuzaifa-qazi/Hackathon-Todo_App",
+      "Full-Stack Todo App (Hackathon project): a multi-user task management app with secure JWT authentication, full CRUD operations, and per-user data isolation. Built with Python, FastAPI, Next.js 16, PostgreSQL, Docker, and JWT. GitHub: https://github.com/MuhammadHuzaifa-qazi/Hackathon-Todo_App",
   },
   {
     title: "Project — AI Textbook Generator",
     content:
-      "AI Textbook Generator (Hackathon project): generated a complete textbook on Physical AI & Humanoid Robotics using spec-driven development and AI-assisted content generation, with a RAG chatbot backend. Built with Python, FastAPI, RAG, and Docusaurus. GitHub: https://github.com/MohammadHuzaifa-qazi/Hackathon_Book_Generated",
+      "AI Textbook Generator (Hackathon project): generated a complete textbook on Physical AI & Humanoid Robotics using spec-driven development and AI-assisted content generation, with a RAG chatbot backend. Built with Python, FastAPI, RAG, and Docusaurus. GitHub: https://github.com/MuhammadHuzaifa-qazi/Hackathon_Book_Generated",
   },
   {
     title: "Project — Central Scents (freelance client)",
@@ -91,7 +91,7 @@ export const KNOWLEDGE_CHUNKS: KnowledgeChunk[] = [
   {
     title: "Project — ThermalOS (team hackathon)",
     content:
-      "ThermalOS (team project for the Forty Guard Hackathon): built collaboratively in a competitive hackathon format, with Huzaifa contributing to both backend and frontend development. Built with Python, FastAPI, Next.js, and Docker. GitHub: https://github.com/MohammadHuzaifa-qazi/ThermalOS",
+      "ThermalOS (team project for the Forty Guard Hackathon): built collaboratively in a competitive hackathon format, with Huzaifa contributing to both backend and frontend development. Built with Python, FastAPI, Next.js, and Docker. GitHub: https://github.com/MuhammadHuzaifa-qazi/ThermalOS",
   },
   {
     title: "Project — RAG Resume Chatbot",
@@ -101,7 +101,7 @@ export const KNOWLEDGE_CHUNKS: KnowledgeChunk[] = [
   {
     title: "Project — LangGraph Agentic Pipeline",
     content:
-      "LangGraph Agentic Pipeline: a complex agentic pipeline using LangGraph state machines for multi-step AI workflows, including tool-calling agents. Built with Python, LangGraph, and LangChain. GitHub: https://github.com/MohammadHuzaifa-qazi/AgenticAI-Using-LangGraph",
+      "LangGraph Agentic Pipeline: a complex agentic pipeline using LangGraph state machines for multi-step AI workflows, including tool-calling agents. Built with Python, LangGraph, and LangChain. GitHub: https://github.com/MuhammadHuzaifa-qazi/AgenticAI-Using-LangGraph",
   },
   {
     title: "Achievements and hackathons",

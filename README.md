@@ -6,12 +6,12 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://myportfolio-delta-tan.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MohammadHuzaifa-qazi)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MuhammadHuzaifa-qazi)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:huzaifaqazi63@email.com)
 
 ---
 
-<img src="https://komarev.com/ghpvc/?username=MohammadHuzaifa-qazi&color=0097B2&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views" />
+<img src="https://komarev.com/ghpvc/?username=MuhammadHuzaifa-qazi&color=0097B2&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views" />
 
 </div>
 
@@ -73,15 +73,15 @@ const huzaifa = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MohammadHuzaifa-qazi&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=0097b2&icon_color=61dafb&text_color=c9d1d9" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=MuhammadHuzaifa-qazi&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=0097b2&icon_color=61dafb&text_color=c9d1d9" width="48%" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MohammadHuzaifa-qazi&theme=radical&hide_border=true&background=0d1117&stroke=0097b2&ring=0097b2&fire=0097b2&currStreakLabel=0097b2&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadHuzaifa-qazi&theme=radical&hide_border=true&background=0d1117&stroke=0097b2&ring=0097b2&fire=0097b2&currStreakLabel=0097b2&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9" width="48%" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MohammadHuzaifa-qazi&bg_color=0d1117&color=0097b2&line=61dafb&point=ffffff&area=true&area_color=0097b2&hide_border=true" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadHuzaifa-qazi&bg_color=0d1117&color=0097b2&line=61dafb&point=ffffff&area=true&area_color=0097b2&hide_border=true" width="95%" />
 
 </div>
 
@@ -91,7 +91,7 @@ const huzaifa = {
 
 <div align="center">
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=MohammadHuzaifa-qazi&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10)
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=MuhammadHuzaifa-qazi&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10)
 
 </div>
 
@@ -140,7 +140,7 @@ const huzaifa = {
 
 `Python` `FastAPI` `Next.js` `Docker`
 
-[📦 GitHub Repo](https://github.com/MohammadHuzaifa-qazi/ThermalOS)
+[📦 GitHub Repo](https://github.com/MuhammadHuzaifa-qazi/ThermalOS)
 
 </td>
   </tr>
@@ -152,7 +152,7 @@ const huzaifa = {
 
 <div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadHuzaifa-qazi&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=0097b2&text_color=c9d1d9&langs_count=8" width="40%" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadHuzaifa-qazi&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=0097b2&text_color=c9d1d9&langs_count=8" width="40%" />
 
 </div>
 
@@ -163,7 +163,7 @@ const huzaifa = {
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:huzaifaqazi63@email.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MohammadHuzaifa-qazi)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MuhammadHuzaifa-qazi)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0097B2?style=for-the-badge&logo=vercel&logoColor=white)](https://myportfolio-delta-tan.vercel.app/)
 

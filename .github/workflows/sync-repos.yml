@@ -28,6 +28,8 @@ jobs:
     name: Sync GitHub Repos → Supabase Vector DB
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
 
     steps:
       # ── 1. Checkout the portfolio repo ──────────────────────────────────────
@@ -57,7 +59,7 @@ jobs:
 
           # GitHub token — GITHUB_TOKEN is automatically available in Actions
           # It gives 1000 req/hr (vs 60/hr unauthenticated), so we always use it
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
 
       # ── 5. Optionally trigger Vercel redeploy after sync ────────────────────
       # Uncomment this step if you want the site to redeploy after every sync

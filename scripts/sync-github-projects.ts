@@ -19,7 +19,7 @@ import { KNOWLEDGE_CHUNKS } from "../lib/chat/knowledge";
 
 // ─── Config ──────────────────────────────────────────────────────────────────
 
-const GITHUB_USERNAME = "MohammadHuzaifa-qazi";
+const GITHUB_USERNAME = "MuhammadHuzaifa-qazi";
 const GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions";
 const GROQ_MODEL = "qwen/qwen3.8-27b";
 

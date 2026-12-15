@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { NAV_LINKS, SITE_CONFIG } from "@/lib/constants";
@@ -15,10 +15,10 @@ function GitHubIcon() {
   );
 }
 
-function GitHubBtn({ className }: { className?: string }) {
+function GitHubBtn({ className, onHover }: { className?: string; onHover?: () => void }) {
   return (
     <a href={SITE_CONFIG.github} target="_blank" rel="noopener noreferrer" className={className}>
-      <MovingBorderButton duration={3000} className="px-3 py-2 h-9 md:px-4 md:h-10 text-xs md:text-sm font-medium flex items-center gap-2">
+      <MovingBorderButton duration={3000} onMouseEnter={onHover} className="px-3 py-2 h-9 md:px-4 md:h-10 text-xs md:text-sm font-medium flex items-center gap-2 transition-transform duration-300 hover:-translate-y-0.5 hover:scale-[1.03]">
         <GitHubIcon />
         <span className="text-black dark:text-white">GitHub</span>
       </MovingBorderButton>
@@ -30,6 +30,29 @@ export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [hovered, setHovered] = useState<number | string | null>(null);
+  const playHoverTone = useCallback(() => {
+    if (typeof window === "undefined") return;
+    try {
+      const AudioContextClass = window.AudioContext ?? (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      if (!AudioContextClass) return;
+      const context = new AudioContextClass();
+      const oscillator = context.createOscillator();
+      const gain = context.createGain();
+      oscillator.type = "sine";
+      oscillator.frequency.setValueAtTime(660, context.currentTime);
+      oscillator.frequency.exponentialRampToValueAtTime(880, context.currentTime + 0.045);
+      gain.gain.setValueAtTime(0.0001, context.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.025, context.currentTime + 0.008);
+      gain.gain.exponentialRampToValueAtTime(0.0001, context.currentTime + 0.07);
+      oscillator.connect(gain);
+      gain.connect(context.destination);
+      oscillator.start();
+      oscillator.stop(context.currentTime + 0.075);
+      oscillator.onended = () => void context.close();
+    } catch {
+      // Audio is an optional enhancement; keep navigation usable if unavailable.
+    }
+  }, []);
   const activeId = useScrollSpy(
     NAV_LINKS.map((l) => l.href.replace("#", "")),
     80
@@ -50,7 +73,7 @@ export function Navbar() {
         className="fixed inset-x-0 top-0 z-[60] px-4 py-4 md:px-8"
       >
         <div
-          className={`liquid-panel mx-auto flex max-w-6xl items-center justify-between rounded-[2rem] px-6 py-4 transition-all duration-500 ${
+          className={`liquid-panel border border-white/[0.12] bg-slate-950/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_18px_60px_rgba(0,0,0,0.28)] backdrop-blur-2xl mx-auto flex max-w-6xl items-center justify-between rounded-[2rem] px-6 py-4 transition-all duration-500 ${
             isScrolled ? "shadow-lg shadow-black/20" : ""
           }`}
         >
@@ -108,7 +131,7 @@ export function Navbar() {
               <a
                 key={link.href}
                 href={link.href}
-                onMouseEnter={() => setHovered(index)}
+                onMouseEnter={() => { setHovered(index); playHoverTone(); }}
                 className={`relative font-sans text-[11px] uppercase tracking-[0.2em] transition-colors duration-300 px-3 py-1.5 z-20 ${
                   activeId === link.href.replace("#", "")
                     ? "text-[#61DAFB]"
@@ -130,11 +153,12 @@ export function Navbar() {
           </nav>
 
           <div className="flex items-center gap-2 sm:gap-3 md:mr-6">
-            <GitHubBtn />
+            <GitHubBtn onHover={playHoverTone} />
 
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="lg:hidden p-2 text-white/60 hover:text-white transition-colors cursor-pointer"
+              onMouseEnter={playHoverTone}
+              className="lg:hidden p-2 text-white/60 hover:text-white transition-all duration-300 hover:-translate-y-0.5 hover:scale-110 cursor-pointer"
               aria-label="Toggle menu"
             >
               {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -160,7 +184,7 @@ export function Navbar() {
                   initial={{ opacity: 0, x: 20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: i * 0.08 }}
-                  onMouseEnter={() => setHovered(`mobile-${i}`)}
+                  onMouseEnter={() => { setHovered(`mobile-${i}`); playHoverTone(); }}
                   onClick={() => setIsOpen(false)}
                   className={`relative font-sans text-sm uppercase tracking-[0.15em] transition-colors duration-300 px-3 py-2 z-20 ${
                     activeId === link.href.replace("#", "")
